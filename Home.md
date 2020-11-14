@@ -1,6 +1,6 @@
 # Autonomo
 
-## # 1. Introduction
+## 1. Introduction
 
 1.1 Purpose
 
