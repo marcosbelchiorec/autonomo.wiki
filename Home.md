@@ -1,3 +1,4 @@
+![](https://imgur.com/MsQ85ds)
 # Autonomo
 
 ## 1. Introduction
