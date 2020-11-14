@@ -1,4 +1,5 @@
-![Autonomo_logo](https://imgur.com/MsQ85ds)
+![Autonomo_logo]([url=https://imgur.com/MsQ85ds][img]http://i.imgur.com/MsQ85ds.jpg[/img][/url])
+
 # Autonomo
 
 ## 1. Introduction
