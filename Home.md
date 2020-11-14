@@ -20,11 +20,11 @@
 
 ## 3. System Features and Requirements
 
-            3.1 Functional Requirements
+3.1 Functional Requirements
 
-            3.2 External Interface Requirements
+3.2 External Interface Requirements
 
-            3.3 System Features
+3.3 System Features
 
-            3.4 Nonfunctional Requirements
+3.4 Nonfunctional Requirements
 
