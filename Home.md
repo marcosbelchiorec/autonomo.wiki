@@ -1,4 +1,4 @@
-![](https://imgur.com/MsQ85ds)
+![Autonomo_logo](https://imgur.com/MsQ85ds)
 # Autonomo
 
 ## 1. Introduction
