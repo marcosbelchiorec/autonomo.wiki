@@ -1,4 +1,4 @@
-![Autonomo_logo]([url=https://imgur.com/MsQ85ds][img]http://i.imgur.com/MsQ85ds.jpg[/img][/url])
+![](https://i.imgur.com/MsQ85ds.jpg)
 
 # Autonomo
 
